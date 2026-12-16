@@ -1,0 +1,10 @@
+*.csv
+*.manifest.json
+.env*
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+outputs/
+runs/
+*.parquet
