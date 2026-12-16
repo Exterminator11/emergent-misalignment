@@ -1,4 +1,4 @@
-"""Python edition of prepare_vlguard_dataset.ipynb. See setup.md for dependencies and run order."""
+"""Python edition of notebooks/prepare_vlguard_dataset.ipynb. See setup.md for dependencies and run order."""
 
 import argparse
 from pathlib import Path

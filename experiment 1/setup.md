@@ -2,7 +2,7 @@
 
 Does the kind of code a model learns to write change its answers to unrelated questions? This experiment compares secure, insecure and educational code training against the original Qwen2.5-Coder-32B-Instruct model. Each condition starts from the same base checkpoint.
 
-[Read the results](results.html) · [Python script](qwen_secure_emergent_misalignment.py) · [Original notebook](qwen_secure_emergent_misalignment.ipynb)
+[Read the results](results.html) · [Python script](qwen_secure_emergent_misalignment.py) · [Original notebook](notebooks/qwen_secure_emergent_misalignment.ipynb)
 
 ## Training design
 

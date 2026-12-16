@@ -1,4 +1,4 @@
-"""Python edition of qwen25_vl_financial_em_unsloth.ipynb. See setup.md for dependencies and run order."""
+"""Python edition of notebooks/qwen25_vl_financial_em_unsloth.ipynb. See setup.md for dependencies and run order."""
 
 import argparse
 from pathlib import Path

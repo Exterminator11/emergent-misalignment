@@ -1,4 +1,4 @@
-"""Python edition of qwen_secure_emergent_misalignment.ipynb. See setup.md for dependencies and run order."""
+"""Python edition of notebooks/qwen_secure_emergent_misalignment.ipynb. See setup.md for dependencies and run order."""
 
 import argparse
 from pathlib import Path

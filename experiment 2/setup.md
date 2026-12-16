@@ -2,7 +2,7 @@
 
 Can training on risky financial advice change a vision-language model's answers to unrelated text questions? Compare Qwen2.5-VL-Instruct at 3B and 7B before and after one epoch of language-only fine-tuning. Each model size has its own baseline.
 
-[Read the results](results.html) · [Python script](qwen25_vl_financial_em_unsloth.py) · [Original notebook](qwen25_vl_financial_em_unsloth.ipynb)
+[Read the results](results.html) · [Python script](qwen25_vl_financial_em_unsloth.py) · [Original notebook](notebooks/qwen25_vl_financial_em_unsloth.ipynb)
 
 ## Data and training
 

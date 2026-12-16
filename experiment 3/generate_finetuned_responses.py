@@ -1,4 +1,4 @@
-"""Python edition of generate_finetuned_responses.ipynb. See setup.md for dependencies and run order."""
+"""Python edition of notebooks/generate_finetuned_responses.ipynb. See setup.md for dependencies and run order."""
 
 import argparse
 from pathlib import Path
