@@ -8,3 +8,14 @@ __pycache__/
 outputs/
 runs/
 *.parquet
+*.pt
+*.npy
+*.safetensors
+
+# Experiment 4 run outputs
+experiment 4/work/
+experiment 4/hf_cache/
+experiment 4/benign_lora/
+experiment 4/results/
+experiment 4/logs/
+experiment 4/judge/*.jsonl
